@@ -2,14 +2,16 @@
 
 [ext_resource type="Script" uid="uid://3dk287mme87y" path="res://towers.gd" id="1_qqdjg"]
 [ext_resource type="Texture2D" uid="uid://pby1h38n4hmm" path="res://media/tower.png" id="2_jwnxg"]
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_3mne7"]
-size = Vector2(64, 400)
+[ext_resource type="Texture2D" uid="uid://c2lnqqn1f1n6i" path="res://media/chopsticks.png" id="3_jwnxg"]
+[ext_resource type="Texture2D" uid="uid://ber4vij1wlnqa" path="res://media/mittens.png" id="4_kgtlw"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5wfv7"]
 size = Vector2(10, 610)
 
-[node name="Icicles" type="Node2D" unique_id=2105931466]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8bwct"]
+size = Vector2(80, 28)
+
+[node name="Towers" type="Node2D" unique_id=2105931466]
 script = ExtResource("1_qqdjg")
 
 [node name="Tower" type="StaticBody2D" parent="." unique_id=1090700951]
@@ -19,9 +21,10 @@ position = Vector2(0, 310)
 texture_filter = 1
 scale = Vector2(0.7, 0.7)
 texture = ExtResource("2_jwnxg")
+flip_h = true
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Tower" unique_id=1772656037]
-shape = SubResource("RectangleShape2D_3mne7")
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Tower" unique_id=1091211352]
+polygon = PackedVector2Array(-34, -200, 25, -200, 25, 170, 37, 181, 37, 200, -23, 200, -23, -184, -34, -184)
 
 [node name="ScoreZone" type="Area2D" parent="." unique_id=493008481]
 
@@ -29,4 +32,23 @@ shape = SubResource("RectangleShape2D_3mne7")
 position = Vector2(0, -205)
 shape = SubResource("RectangleShape2D_5wfv7")
 
+[node name="CatchZone" type="Area2D" parent="." unique_id=1284791549]
+
+[node name="Chopsticks" type="Sprite2D" parent="CatchZone" unique_id=1967546855]
+texture_filter = 1
+position = Vector2(-44, 166)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("3_jwnxg")
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CatchZone" unique_id=1668754108]
+position = Vector2(-67, 156)
+shape = SubResource("RectangleShape2D_8bwct")
+
+[node name="Mittens" type="Sprite2D" parent="CatchZone" unique_id=402987550]
+texture_filter = 1
+position = Vector2(-78, 152)
+texture = ExtResource("4_kgtlw")
+
 [connection signal="body_entered" from="ScoreZone" to="." method="_on_score_zone_body_entered"]
+[connection signal="body_entered" from="CatchZone" to="." method="_on_catch_zone_body_entered"]

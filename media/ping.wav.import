@@ -2,13 +2,13 @@
 
 importer="wav"
 type="AudioStreamWAV"
-uid="uid://cptb471thjitf"
-path="res://.godot/imported/raptorRoar.wav-f62730b8241b8f66634fa328fe2960da.sample"
+uid="uid://bsvjtu6e5jdcp"
+path="res://.godot/imported/ping.wav-b82ca279d4e5210295231bd25938ce65.sample"
 
 [deps]
 
-source_file="res://media/audio/raptorRoar.wav"
-dest_files=["res://.godot/imported/raptorRoar.wav-f62730b8241b8f66634fa328fe2960da.sample"]
+source_file="res://media/ping.wav"
+dest_files=["res://.godot/imported/ping.wav-b82ca279d4e5210295231bd25938ce65.sample"]
 
 [params]
 
