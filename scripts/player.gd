@@ -22,7 +22,7 @@ func _physics_process(delta: float) -> void:
 	velocity.y += GRAVITY * delta
 	move_and_slide()
 	
-	$Sprite2D.rotation = clampf(velocity.y / 1000.0, -0.5, 0.8)
+	$Starship.rotation = clampf(velocity.y / 1000.0, 0.2, 1.0)
 
 	if get_slide_collision_count() > 0:
 		die()
