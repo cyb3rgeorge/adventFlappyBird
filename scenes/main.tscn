@@ -1,14 +1,16 @@
 [gd_scene format=3 uid="uid://dn88cowhh5pi2"]
 
 [ext_resource type="Script" uid="uid://df5q8n2eyqe7f" path="res://scripts/main.gd" id="1_sugp2"]
-[ext_resource type="Texture2D" uid="uid://bxnhexihyl7bo" path="res://scenes/bg.png" id="2_sugp2"]
 [ext_resource type="PackedScene" uid="uid://by7nyx5t5cvmy" path="res://scenes/player.tscn" id="3_tbgi4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5wfv7"]
 size = Vector2(3000, 64)
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_0wfyh"]
+load_path = "res://.godot/imported/bg.png-716d632989c5da282f43430280b79aba.ctex"
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jyhfs"]
-texture = ExtResource("2_sugp2")
+texture = SubResource("CompressedTexture2D_0wfyh")
 texture_region_size = Vector2i(64, 64)
 0:0/0 = 0
 1:0/0 = 0

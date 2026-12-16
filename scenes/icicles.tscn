@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bxx4hvn0jmp2l"]
 
-[ext_resource type="Script" uid="uid://c5ooga7osar3x" path="res://scripts/towers.gd" id="1_nj241"]
+[ext_resource type="Script" uid="uid://c5ooga7osar3x" path="res://scripts/icicles.gd" id="1_qqdjg"]
 [ext_resource type="Texture2D" uid="uid://bfa3buax6e87x" path="res://icon.svg" id="2_kdpey"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3mne7"]
@@ -10,7 +10,7 @@ size = Vector2(64, 400)
 size = Vector2(10, 200)
 
 [node name="Icicles" type="Node2D" unique_id=2105931466]
-script = ExtResource("1_nj241")
+script = ExtResource("1_qqdjg")
 
 [node name="TopIcicle" type="StaticBody2D" parent="." unique_id=610996996]
 position = Vector2(0, -310)
