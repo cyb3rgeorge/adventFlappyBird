@@ -1,6 +1,6 @@
 extends Node
 
-const icicles_scene = preload("res://scenes/icicles.tscn")
+const towers_scene = preload("res://scenes/towers.tscn")
 
 const SPACING = 450.0
 
@@ -44,12 +44,12 @@ func _process(delta: float) -> void:
 
 
 func spawn_icicles(x: float) -> void:
-	var icicles = icicles_scene.instantiate()
-	icicles.position = Vector2(x, randf_range(GAP_Y_MIN, GAP_Y_MAX))
-	icicles.scored.connect(_on_scored)
+	var towers = towers_scene.instantiate()
+	towers.position = Vector2(x, randf_range(GAP_Y_MIN, GAP_Y_MAX))
+	towers.scored.connect(_on_scored)
 	
-	add_child(icicles)
-	icicle_list.append(icicles)
+	add_child(towers)
+	icicle_list.append(towers)
 
 
 func _on_scored() -> void:

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bxx4hvn0jmp2l"]
 
-[ext_resource type="Script" uid="uid://c5ooga7osar3x" path="res://scripts/icicles.gd" id="1_qqdjg"]
-[ext_resource type="Texture2D" uid="uid://pby1h38n4hmm" path="res://media/tower.png" id="2_nj241"]
+[ext_resource type="Script" uid="uid://3dk287mme87y" path="res://towers.gd" id="1_qqdjg"]
+[ext_resource type="Texture2D" uid="uid://pby1h38n4hmm" path="res://media/tower.png" id="2_jwnxg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3mne7"]
 size = Vector2(64, 400)
@@ -12,15 +12,15 @@ size = Vector2(10, 610)
 [node name="Icicles" type="Node2D" unique_id=2105931466]
 script = ExtResource("1_qqdjg")
 
-[node name="BottomIcicle" type="StaticBody2D" parent="." unique_id=1090700951]
+[node name="Tower" type="StaticBody2D" parent="." unique_id=1090700951]
 position = Vector2(0, 310)
 
-[node name="Sprite2D" type="Sprite2D" parent="BottomIcicle" unique_id=1388305271]
+[node name="Sprite2D" type="Sprite2D" parent="Tower" unique_id=1388305271]
 texture_filter = 1
 scale = Vector2(0.7, 0.7)
-texture = ExtResource("2_nj241")
+texture = ExtResource("2_jwnxg")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="BottomIcicle" unique_id=1772656037]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Tower" unique_id=1772656037]
 shape = SubResource("RectangleShape2D_3mne7")
 
 [node name="ScoreZone" type="Area2D" parent="." unique_id=493008481]

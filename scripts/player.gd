@@ -15,6 +15,9 @@ func _physics_process(delta: float) -> void:
 	if Input.is_action_just_pressed("jump"):
 		velocity.y = FLAP_STRENGTH
 		started = true
+		$Starship/Plume.show()
+		await get_tree().create_timer(2.0).timeout
+		$Starship/Plume.hide()
 	if not started:
 		return
 		

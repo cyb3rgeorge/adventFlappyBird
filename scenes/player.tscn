@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://vnjtaurayx6m" path="res://scripts/player.gd" id="1_g2els"]
 [ext_resource type="Texture2D" uid="uid://dw8wywh6jublf" path="res://media/starship.png" id="2_qhqgy"]
 [ext_resource type="Texture2D" uid="uid://toilykh03usk" path="res://media/santa.png" id="3_dqkch"]
+[ext_resource type="Texture2D" uid="uid://chle03s85lbw" path="res://media/enginePlume.png" id="4_dqkch"]
 
 [node name="Player" type="Node2D" unique_id=1945958365]
 
@@ -27,6 +28,14 @@ position = Vector2(-38, -38)
 rotation = -1.5707964
 scale = Vector2(2, 2)
 texture = ExtResource("3_dqkch")
+
+[node name="Plume" type="Sprite2D" parent="Player/Starship" unique_id=560289147]
+visible = false
+texture_filter = 1
+position = Vector2(1.5258789e-05, 188.57141)
+rotation = -1.5707964
+scale = Vector2(1.4285713, 1.4285713)
+texture = ExtResource("4_dqkch")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Player" unique_id=806768030]
 polygon = PackedVector2Array(-72, -12, 57, -12, 72, 0, 57, 12, -72, 12)
