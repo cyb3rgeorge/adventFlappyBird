@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bxx4hvn0jmp2l"]
 
-[ext_resource type="Script" uid="uid://3dk287mme87y" path="res://towers.gd" id="1_qqdjg"]
+[ext_resource type="Script" uid="uid://3dk287mme87y" path="res://scripts/towers.gd" id="1_qqdjg"]
 [ext_resource type="Texture2D" uid="uid://pby1h38n4hmm" path="res://media/tower.png" id="2_jwnxg"]
 [ext_resource type="Texture2D" uid="uid://c2lnqqn1f1n6i" path="res://media/chopsticks.png" id="3_jwnxg"]
 [ext_resource type="Texture2D" uid="uid://ber4vij1wlnqa" path="res://media/mittens.png" id="4_kgtlw"]
